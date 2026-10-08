@@ -42,7 +42,7 @@ def estimate_depth(focal_length, real_width, pixel_width):
 # ---------------- MAIN ----------------
 def main():
 
-    VIDEO_PATH = "/home/prakhargupta/Desktop/Research/VID-20260203-WA0060.mp4"   # <-- CHANGE THIS
+    VIDEO_PATH = "flight_video.mp4"   # <-- CHANGE THIS
     cap = cv2.VideoCapture(VIDEO_PATH)
     if not cap.isOpened():
         print(f"Error: could not open video file: {VIDEO_PATH}")

@@ -8,7 +8,7 @@ import numpy as np
 from ultralytics import YOLO
 import time
 
-MODEL_PATH = "/home/prakhargupta/Desktop/Research/Tello paths/yolov8m-drone.pt"
+MODEL_PATH = "yolov8n-drone.pt"
 model = YOLO(MODEL_PATH)
 
 

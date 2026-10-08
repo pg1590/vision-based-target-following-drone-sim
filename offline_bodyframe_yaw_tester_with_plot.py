@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from ultralytics import YOLO
 from collections import deque
 
-model = YOLO("/home/prakhargupta/Desktop/Research/Tello paths/yolov8m-drone.pt")
+model = YOLO("yolov8n-drone.pt")
 
 class PID:
     def __init__(self, kp, ki, kd, limit=50, window_size=100):
@@ -35,7 +35,7 @@ def estimate_depth(focal_length, real_width, pixel_width):
 
 def main():
 
-    VIDEO_PATH = "/home/prakhargupta/Desktop/Research/VID-20260203-WA0060.mp4"  # <-- CHANGE THIS
+    VIDEO_PATH = "flight_video.mp4"  # <-- CHANGE THIS
     cap = cv2.VideoCapture(VIDEO_PATH)
 
     REAL_WIDTH = 0.098

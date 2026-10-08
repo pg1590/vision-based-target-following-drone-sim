@@ -9,7 +9,7 @@ from ultralytics import YOLO
 import time
 
 # ---------------- YOLO MODEL ----------------
-MODEL_PATH = "/home/prakhargupta/Desktop/Research/Tello paths/yolov8m-drone.pt"
+MODEL_PATH = "yolov8n-drone.pt"
 model = YOLO(MODEL_PATH)
 
 # ---------------- PARAMETERS ----------------

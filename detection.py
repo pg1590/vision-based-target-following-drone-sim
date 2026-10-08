@@ -2,7 +2,7 @@
 import cv2
 from ultralytics import YOLO
 
-MODEL_PATH = "yolov8m-drone.pt"
+MODEL_PATH = "yolov8n-drone.pt"
 
 print("Loading YOLO model (drone.py)...")
 model = YOLO(MODEL_PATH)
